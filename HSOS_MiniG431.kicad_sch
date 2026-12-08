@@ -13337,7 +13337,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "liebler_MECH:SW_Push_1P1T_NO_6x6mm_H6.5mm_Reverse"
+		(property "Footprint" "liebler_MECH:SW_SPST_TL3342_smaller_handsolder"
 			(at 11.43 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -13370,7 +13370,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C541960"
+		(property "LCSC" "C2886898"
 			(at 16.51 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -21062,7 +21062,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "liebler_MECH:SW_Push_1P1T_NO_6x6mm_H6.5mm_Reverse"
+		(property "Footprint" "liebler_MECH:SW_SPST_TL3342_smaller_handsolder"
 			(at 11.43 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -21095,7 +21095,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C541960"
+		(property "LCSC" "C2886898"
 			(at 16.51 52.07 0)
 			(hide yes)
 			(show_name no)
