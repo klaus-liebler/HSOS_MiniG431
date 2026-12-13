@@ -9278,10 +9278,6 @@
 		(uuid "8cd43803-05c4-4664-8ea4-32f69519dc63")
 	)
 	(no_connect
-		(at 184.15 96.52)
-		(uuid "9f174532-f14a-439a-8e1b-21fc5ad2c14e")
-	)
-	(no_connect
 		(at 39.37 184.15)
 		(uuid "a0179339-f91f-4087-80e6-24011e395504")
 	)
@@ -9944,6 +9940,16 @@
 			(type default)
 		)
 		(uuid "c2148984-6cdb-433f-969c-83e2fe9d4d1c")
+	)
+	(wire
+		(pts
+			(xy 179.07 96.52) (xy 184.15 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c74e3c16-95be-41ba-9d45-5bce81b8f1ce")
 	)
 	(wire
 		(pts
@@ -27449,6 +27455,83 @@
 			(project "HSOS_MiniG431"
 				(path "/a02a07f0-a367-4908-9812-1e2e71a9ab5d"
 					(reference "#PWR0129")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 179.07 96.52 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "dce38e61-ce72-4fee-a3a5-d527b08986b8")
+		(property "Reference" "#PWR0113"
+			(at 175.26 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 179.07 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 179.07 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 179.07 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 179.07 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9e3f00c5-a5df-48fb-ab29-843e9da27991")
+		)
+		(instances
+			(project "HSOS_MiniG431"
+				(path "/a02a07f0-a367-4908-9812-1e2e71a9ab5d"
+					(reference "#PWR0113")
 					(unit 1)
 				)
 			)
