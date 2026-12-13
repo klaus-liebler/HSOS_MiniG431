@@ -280,6 +280,7 @@
         0.3,
         0.4,
         0.6,
+        0.8,
         1.2
       ],
       "tuning_pattern_settings": {
@@ -739,7 +740,7 @@
         "uuid": "a02a07f0-a367-4908-9812-1e2e71a9ab5d"
       }
     ],
-    "used_designators": "#PWR113",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
