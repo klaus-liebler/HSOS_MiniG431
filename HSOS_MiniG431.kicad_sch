@@ -2888,172 +2888,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:D_Schottky"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "D_Schottky"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Schottky diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode Schottky"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "D_Schottky_0_1"
-				(polyline
-					(pts
-						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "D_Schottky_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:D_TVS"
 			(pin_numbers
 				(hide yes)
@@ -6832,6 +6666,225 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "liebler_MECH:SW_SPDT_with_Shell"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SW_SPDT_with_Shell"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "liebler_MECH:SP2T"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Switch, single pole double throw"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch single-pole double-throw spdt ON-ON"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SP2T*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_SPDT_with_Shell_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.651 0.254) (xy 1.651 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 -2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_SPDT_with_Shell_1_1"
+				(rectangle
+					(start -3.175 3.81)
+					(end 3.175 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 2.54)
+					(name "SH"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "SH"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "liebler_OPTO:SK6812MINI-E_Reverse"
 			(pin_names
 				(offset 0.254)
@@ -6863,7 +6916,7 @@
 					(justify left top)
 				)
 			)
-			(property "Footprint" "liebler_OPTO:SK6812MINI-E_REV"
+			(property "Footprint" "liebler_OPTO:SK6812MINI-E_ReverseMount"
 				(at 1.27 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6875,7 +6928,7 @@
 					(justify left top)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4960/4960_SK6812MINI-E_REV02_EN.pdf"
 				(at 2.54 -9.525 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6887,7 +6940,7 @@
 					(justify left top)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "RGB LED with integrated controller, reverse mount, pin numbering as in the datasheet, differs from KiCad, use only with footprint SK6812MINI-E_REV"
 				(at 1.778 22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7109,7 +7162,7 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U3"
+			(property "Reference" "U"
 				(at 2.1433 12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7142,7 +7195,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20240621/E583E2F94B562F3379D55107EB6AE7D9.pdf"
 				(at 6.35 -1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7153,7 +7206,7 @@
 					)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "H-bridge DC motor driver, SOIC-8"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7339,492 +7392,6 @@
 						)
 					)
 					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "liebler_SWITCHES:SW_SPDT_with_Shell"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "SW"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SW_SPDT_with_Shell"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Switch, single pole double throw"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "switch single-pole double-throw spdt ON-ON"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SW_SPDT_with_Shell_0_1"
-				(circle
-					(center -2.032 0)
-					(radius 0.4572)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.651 0.254) (xy 1.651 2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 2.54)
-					(radius 0.4572)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 -2.54)
-					(radius 0.4572)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SW_SPDT_with_Shell_1_1"
-				(rectangle
-					(start -3.175 3.81)
-					(end 3.175 -3.81)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin passive line
-					(at 5.08 2.54 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -2.54 180)
-					(length 2.54)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -3.81 0)
-					(length 2.54)
-					(name "SH"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "SH"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "power:+12V"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+12V"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+12V\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+12V_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+12V_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "power:+15V"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+15V"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+15V\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+15V_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+15V_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -9316,12 +8883,6 @@
 		(uuid "9924db84-5a8b-4392-ba34-8424bfbd7c83")
 	)
 	(junction
-		(at 39.37 156.21)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9c761b55-1132-4d46-988a-ee14147afff6")
-	)
-	(junction
 		(at 214.63 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9406,7 +8967,7 @@
 		(uuid "dd1b8c61-4491-4443-9998-9d513318f2a0")
 	)
 	(junction
-		(at 184.15 92.71)
+		(at 184.15 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e0c02991-c2b6-43f7-8dac-2a6f3ec60a51")
@@ -9422,10 +8983,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fce9b67c-463f-4033-bae8-770f8c21d7a4")
-	)
-	(no_connect
-		(at 194.31 95.25)
-		(uuid "01bd1844-3a4c-425d-b1ab-507622b9fb25")
 	)
 	(no_connect
 		(at 246.38 71.12)
@@ -9671,7 +9228,7 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 90.17) (xy 196.85 100.33)
+			(xy 196.85 91.44) (xy 196.85 101.6)
 		)
 		(stroke
 			(width 0)
@@ -9861,7 +9418,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 100.33) (xy 181.61 92.71)
+			(xy 181.61 101.6) (xy 181.61 93.98)
 		)
 		(stroke
 			(width 0)
@@ -10031,7 +9588,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 90.17) (xy 196.85 90.17)
+			(xy 194.31 91.44) (xy 196.85 91.44)
 		)
 		(stroke
 			(width 0)
@@ -10051,7 +9608,7 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 100.33) (xy 194.31 100.33)
+			(xy 196.85 101.6) (xy 194.31 101.6)
 		)
 		(stroke
 			(width 0)
@@ -10091,7 +9648,7 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 100.33) (xy 181.61 100.33)
+			(xy 184.15 101.6) (xy 181.61 101.6)
 		)
 		(stroke
 			(width 0)
@@ -10231,7 +9788,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 92.71) (xy 184.15 92.71)
+			(xy 181.61 93.98) (xy 184.15 93.98)
 		)
 		(stroke
 			(width 0)
@@ -10368,6 +9925,10 @@
 			(type default)
 		)
 		(uuid "ffbe2971-6e32-407f-bcd0-434619e48a1a")
+	)
+	(no_connect
+		(at 194.31 96.52)
+		(uuid "01bd1844-3a4c-425d-b1ab-507622b9fb25")
 	)
 	(label "M2_FI"
 		(at 155 208.19 90)
@@ -10620,7 +10181,7 @@
 		(uuid "37e51963-6c72-43e6-a0e5-58c0581c664d")
 	)
 	(label "CANL"
-		(at 176.53 92.71 180)
+		(at 176.53 93.98 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11170,7 +10731,7 @@
 		(uuid "b92415c2-46a1-4796-a540-fd8c5ad6d40a")
 	)
 	(label "CANH"
-		(at 194.31 90.17 0)
+		(at 194.31 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13138,7 +12699,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20240621/E583E2F94B562F3379D55107EB6AE7D9.pdf"
 			(at 231.14 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -13149,7 +12710,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "H-bridge DC motor driver, SOIC-8"
 			(at 224.79 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -13859,7 +13420,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "liebler_MECH:SW_SPST_TL3342_smaller_handsolder"
+		(property "Footprint" "liebler_MECH:SW_SPST_TL3342_SmallCrtYd_HandSolder"
 			(at 11.43 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -15920,7 +15481,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 180.34 92.71 90)
+		(at 180.34 93.98 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15930,7 +15491,7 @@
 		(dnp no)
 		(uuid "3ed2ec7d-e5ad-4c32-bf0d-93c9da9cab55")
 		(property "Reference" "R63"
-			(at 179.07 88.9 0)
+			(at 179.07 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15940,7 +15501,7 @@
 			)
 		)
 		(property "Value" "120"
-			(at 181.61 88.9 0)
+			(at 181.61 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15950,7 +15511,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 180.34 92.71 0)
+			(at 180.34 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15961,7 +15522,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 180.34 92.71 0)
+			(at 180.34 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15972,7 +15533,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 180.34 92.71 0)
+			(at 180.34 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15983,7 +15544,7 @@
 			)
 		)
 		(property "LCSC" "C22787"
-			(at 180.34 92.71 0)
+			(at 180.34 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16859,7 +16420,7 @@
 				)
 			)
 		)
-		(property "Footprint" "liebler_OPTO:SK6812MINI-E_REV"
+		(property "Footprint" "liebler_OPTO:SK6812MINI-E_ReverseMount"
 			(at 158.75 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -16871,7 +16432,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4960/4960_SK6812MINI-E_REV02_EN.pdf"
 			(at 160.02 180.975 0)
 			(hide yes)
 			(show_name no)
@@ -16883,7 +16444,7 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "RGB LED with integrated controller, reverse mount, pin numbering as in the datasheet, differs from KiCad, use only with footprint SK6812MINI-E_REV"
 			(at 159.258 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -17443,7 +17004,7 @@
 				)
 			)
 		)
-		(property "Footprint" "liebler_OPTO:SK6812MINI-E_REV"
+		(property "Footprint" "liebler_OPTO:SK6812MINI-E_ReverseMount"
 			(at 143.51 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -17455,7 +17016,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4960/4960_SK6812MINI-E_REV02_EN.pdf"
 			(at 144.78 180.975 0)
 			(hide yes)
 			(show_name no)
@@ -17467,7 +17028,7 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "RGB LED with integrated controller, reverse mount, pin numbering as in the datasheet, differs from KiCad, use only with footprint SK6812MINI-E_REV"
 			(at 144.018 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -18491,7 +18052,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "liebler_MECH:SW_SPST_TL3342_smaller_handsolder"
+		(property "Footprint" "liebler_MECH:SW_SPST_TL3342_SmallCrtYd_HandSolder"
 			(at 44.45 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -18783,7 +18344,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 189.23 100.33 180)
+		(at 189.23 101.6 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18793,7 +18354,7 @@
 		(dnp no)
 		(uuid "6bad93d3-70ca-435a-8765-00e36acab914")
 		(property "Reference" "JP2"
-			(at 185.42 101.6 0)
+			(at 185.42 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18803,7 +18364,7 @@
 			)
 		)
 		(property "Value" "CAN-Term"
-			(at 188.8 98.17 0)
+			(at 188.8 99.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18813,7 +18374,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 189.23 100.33 0)
+			(at 189.23 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18824,7 +18385,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 189.23 100.33 0)
+			(at 189.23 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18835,7 +18396,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 189.23 100.33 0)
+			(at 189.23 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20515,7 +20076,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "liebler_CONN:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical_smaller"
+		(property "Footprint" "liebler_CONN:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical_SmallCrtYd"
 			(at 166.37 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -21563,7 +21124,7 @@
 				)
 			)
 		)
-		(property "Footprint" "liebler_OPTO:SK6812MINI-E_REV"
+		(property "Footprint" "liebler_OPTO:SK6812MINI-E_ReverseMount"
 			(at 128.27 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -21575,7 +21136,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4960/4960_SK6812MINI-E_REV02_EN.pdf"
 			(at 129.54 180.975 0)
 			(hide yes)
 			(show_name no)
@@ -21587,7 +21148,7 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "RGB LED with integrated controller, reverse mount, pin numbering as in the datasheet, differs from KiCad, use only with footprint SK6812MINI-E_REV"
 			(at 128.778 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -21907,7 +21468,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "liebler_MECH:SW_SPST_TL3342_smaller_handsolder"
+		(property "Footprint" "liebler_MECH:SW_SPST_TL3342_SmallCrtYd_HandSolder"
 			(at 11.43 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -22658,7 +22219,7 @@
 				)
 			)
 		)
-		(property "Footprint" "liebler_CONN:USB_C_Receptacle_HRO_TYPE-C-31-M-12_smaller"
+		(property "Footprint" "liebler_CONN:USB_C_Receptacle_HRO_TYPE-C-31-M-12_SmallCrtYd"
 			(at 27.94 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -25346,7 +24907,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20240621/E583E2F94B562F3379D55107EB6AE7D9.pdf"
 			(at 257.81 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -25357,7 +24918,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "H-bridge DC motor driver, SOIC-8"
 			(at 251.46 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -28421,7 +27982,7 @@
 				)
 			)
 		)
-		(property "Footprint" "liebler_CONN:USB_C_Receptacle_HRO_TYPE-C-31-M-12_smaller"
+		(property "Footprint" "liebler_CONN:USB_C_Receptacle_HRO_TYPE-C-31-M-12_SmallCrtYd"
 			(at 27.94 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -28548,8 +28109,8 @@
 		)
 	)
 	(symbol
-		(lib_id "liebler_SWITCHES:SW_SPDT_with_Shell")
-		(at 189.23 92.71 0)
+		(lib_id "liebler_MECH:SW_SPDT_with_Shell")
+		(at 189.23 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28560,27 +28121,29 @@
 		(fields_autoplaced yes)
 		(uuid "e1044551-fbfd-42f7-8730-4c23e3f2ca85")
 		(property "Reference" "SW3"
-			(at 189.23 83.82 0)
+			(at 186.69 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "TERM"
-			(at 189.23 86.36 0)
+			(at 186.69 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "liebler_MECH:SP2T"
-			(at 189.23 92.71 0)
+			(at 189.23 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28590,8 +28153,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 189.23 100.33 0)
+		(property "Datasheet" "~"
+			(at 189.23 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28602,7 +28165,7 @@
 			)
 		)
 		(property "Description" "Switch, single pole double throw"
-			(at 189.23 92.71 0)
+			(at 189.23 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

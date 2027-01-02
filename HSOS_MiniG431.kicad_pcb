@@ -309,7 +309,7 @@
 			)
 		)
 	)
-	(footprint "liebler_OPTO:SK6812MINI-E_REV"
+	(footprint "liebler_OPTO:SK6812MINI-E_ReverseMount"
 		(layer "F.Cu")
 		(uuid "00e95489-8e10-4aeb-9578-f167aa84eba7")
 		(at 121.7 179.15)
@@ -5917,7 +5917,7 @@
 			)
 		)
 	)
-	(footprint "liebler_CONN:USB_C_Receptacle_HRO_TYPE-C-31-M-12_smaller"
+	(footprint "liebler_CONN:USB_C_Receptacle_HRO_TYPE-C-31-M-12_SmallCrtYd"
 		(layer "F.Cu")
 		(uuid "64f53040-5fc0-4f40-951d-eaf9344510ef")
 		(at 120.257974 108.911298 180)
@@ -10494,7 +10494,7 @@
 			)
 		)
 	)
-	(footprint "liebler_OPTO:SK6812MINI-E_REV"
+	(footprint "liebler_OPTO:SK6812MINI-E_ReverseMount"
 		(layer "F.Cu")
 		(uuid "b35a9dc4-b276-47ce-8b26-3eedc36273d5")
 		(at 103.7 179.15)
@@ -13986,7 +13986,7 @@
 			)
 		)
 	)
-	(footprint "liebler_OPTO:SK6812MINI-E_REV"
+	(footprint "liebler_OPTO:SK6812MINI-E_ReverseMount"
 		(layer "F.Cu")
 		(uuid "f014f44b-7d83-4d9b-b175-7421062cc061")
 		(at 112.7 179.15)
@@ -15129,7 +15129,7 @@
 			)
 		)
 	)
-	(footprint "liebler_CONN:USB_C_Receptacle_HRO_TYPE-C-31-M-12_smaller"
+	(footprint "liebler_CONN:USB_C_Receptacle_HRO_TYPE-C-31-M-12_SmallCrtYd"
 		(layer "F.Cu")
 		(uuid "f8fa2364-23d0-4d2e-8933-2c48b87b241d")
 		(at 105.145217 108.895978 180)
@@ -16814,7 +16814,7 @@
 			)
 		)
 	)
-	(footprint "liebler_MECH:SW_SPST_TL3342_smaller_handsolder"
+	(footprint "liebler_MECH:SW_SPST_TL3342_SmallCrtYd_HandSolder"
 		(layer "B.Cu")
 		(uuid "1f5cf08c-3678-4f1a-b0da-8dd0e4c5baa0")
 		(at 118.00402 164.397989 -90)
@@ -18172,7 +18172,7 @@
 			)
 		)
 	)
-	(footprint "liebler_MECH:SW_SPST_TL3342_smaller_handsolder"
+	(footprint "liebler_MECH:SW_SPST_TL3342_SmallCrtYd_HandSolder"
 		(layer "B.Cu")
 		(uuid "2f225e5a-e2ea-4cee-804e-ac95513ce657")
 		(at 107.40402 164.397989 -90)
@@ -19288,7 +19288,7 @@
 			)
 		)
 	)
-	(footprint "liebler_MECH:SW_SPST_TL3342_smaller_handsolder"
+	(footprint "liebler_MECH:SW_SPST_TL3342_SmallCrtYd_HandSolder"
 		(layer "B.Cu")
 		(uuid "919f4cdf-c31a-442c-acdb-183fcc9410a0")
 		(at 112.7 164.4 -90)
@@ -21473,7 +21473,7 @@
 			)
 		)
 	)
-	(footprint "liebler_CONN:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical_smaller"
+	(footprint "liebler_CONN:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical_SmallCrtYd"
 		(layer "B.Cu")
 		(uuid "f4ef8562-8dfb-4097-a1fb-daf593a1af06")
 		(at 108.5 131.15 180)
